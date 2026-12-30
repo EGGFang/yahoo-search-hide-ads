@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Yahoo 搜尋－隱藏廣告"
+  },
+  "extShortName": {
+    "message": "Yahoo 隱藏廣告"
+  },
+  "extDescription": {
+    "message": "隱藏 Yahoo 網頁搜尋的贊助網站與商品廣告，保留自然結果及免費商品。"
+  }
+}

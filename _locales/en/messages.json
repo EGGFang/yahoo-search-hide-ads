@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Yahoo Search: Hide Ads"
+  },
+  "extShortName": {
+    "message": "Hide Yahoo Ads"
+  },
+  "extDescription": {
+    "message": "Hides sponsored sites and product ads on Yahoo web search. Regular results and free product listings stay."
+  }
+}

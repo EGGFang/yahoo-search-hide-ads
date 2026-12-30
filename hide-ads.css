@@ -1,0 +1,8 @@
+/* Yahoo marks its ad lists separately from web results and product cards. */
+.searchCenterTopAds,
+.searchCenterMiddleAds,
+.searchCenterBottomAds,
+.searchRightTopAds,
+.searchRightBottomAds {
+  display: none !important;
+}
